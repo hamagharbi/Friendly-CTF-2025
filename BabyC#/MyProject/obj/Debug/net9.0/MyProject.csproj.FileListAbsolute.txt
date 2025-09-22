@@ -1,0 +1,14 @@
+C:\Users\Mohamed\Desktop\Friendly CTF\Baby C#\MyProject\bin\Debug\net9.0\MyProject.exe
+C:\Users\Mohamed\Desktop\Friendly CTF\Baby C#\MyProject\bin\Debug\net9.0\MyProject.deps.json
+C:\Users\Mohamed\Desktop\Friendly CTF\Baby C#\MyProject\bin\Debug\net9.0\MyProject.runtimeconfig.json
+C:\Users\Mohamed\Desktop\Friendly CTF\Baby C#\MyProject\bin\Debug\net9.0\MyProject.dll
+C:\Users\Mohamed\Desktop\Friendly CTF\Baby C#\MyProject\bin\Debug\net9.0\MyProject.pdb
+C:\Users\Mohamed\Desktop\Friendly CTF\Baby C#\MyProject\obj\Debug\net9.0\MyProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mohamed\Desktop\Friendly CTF\Baby C#\MyProject\obj\Debug\net9.0\MyProject.AssemblyInfoInputs.cache
+C:\Users\Mohamed\Desktop\Friendly CTF\Baby C#\MyProject\obj\Debug\net9.0\MyProject.AssemblyInfo.cs
+C:\Users\Mohamed\Desktop\Friendly CTF\Baby C#\MyProject\obj\Debug\net9.0\MyProject.csproj.CoreCompileInputs.cache
+C:\Users\Mohamed\Desktop\Friendly CTF\Baby C#\MyProject\obj\Debug\net9.0\MyProject.dll
+C:\Users\Mohamed\Desktop\Friendly CTF\Baby C#\MyProject\obj\Debug\net9.0\refint\MyProject.dll
+C:\Users\Mohamed\Desktop\Friendly CTF\Baby C#\MyProject\obj\Debug\net9.0\MyProject.pdb
+C:\Users\Mohamed\Desktop\Friendly CTF\Baby C#\MyProject\obj\Debug\net9.0\MyProject.genruntimeconfig.cache
+C:\Users\Mohamed\Desktop\Friendly CTF\Baby C#\MyProject\obj\Debug\net9.0\ref\MyProject.dll

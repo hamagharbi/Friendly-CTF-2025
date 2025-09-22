@@ -1,0 +1,2 @@
+C:\Users\Mohamed\Desktop\Friendly CTF\RansomRSA\out\RansomRSA.pdb
+C:\Users\Mohamed\Desktop\Friendly CTF\RansomRSA\out\RansomRSA.exe

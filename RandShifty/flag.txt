@@ -1,0 +1,3 @@
+Securinets{Ju5t_S0m3_Sh1ft_Op3r4t1on5_4nd_PRNG!}
+
+SEED = 0xB9E37C5D2A10F3B7

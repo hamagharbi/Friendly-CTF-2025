@@ -1,0 +1,22 @@
+version: "3.8"
+services:
+  coffee-chal:
+    build: .
+    image: coffee-chal:latest
+    ports:
+      - "1338:1338"
+    # runtime security & resource hints
+    mem_limit: 200m
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 200M
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    restart: unless-stopped

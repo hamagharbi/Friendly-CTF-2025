@@ -1,0 +1,17 @@
+version: "3.8"
+services:
+  rev-chal:
+    build: .
+    image: rev-chal:latest
+    ports:
+      - "1337:1337"
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 200M
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    read_only: true
